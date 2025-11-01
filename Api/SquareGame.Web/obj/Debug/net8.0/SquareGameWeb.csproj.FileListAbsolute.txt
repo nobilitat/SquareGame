@@ -1,0 +1,132 @@
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\appsettings.Development.json
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\appsettings.json
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\SquareGameWeb.exe
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\SquareGameWeb.deps.json
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\SquareGameWeb.runtimeconfig.json
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.csproj.AssemblyReference.cache
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.AssemblyInfoInputs.cache
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.AssemblyInfo.cs
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.csproj.CoreCompileInputs.cache
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets.build.json
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets.development.json
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets\msbuild.SquareGameWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets\msbuild.build.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\staticwebassets.pack.json
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\scopedcss\bundle\SquareGameWeb.styles.css
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGa.290847A5.Up2Date
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\refint\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\SquareGameWeb.genruntimeconfig.cache
+D:\projects\SquareGame\Task2\SquareGameWeb\obj\Debug\net8.0\ref\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\appsettings.Development.json
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\appsettings.json
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.exe
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.deps.json
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.runtimeconfig.json
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.AssemblyReference.cache
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfoInputs.cache
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfo.cs
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.CoreCompileInputs.cache
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGa.290847A5.Up2Date
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\refint\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.genruntimeconfig.cache
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\ref\SquareGameWeb.dll
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.SquareGameWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.build.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SquareGameWeb.props
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\staticwebassets.pack.json
+D:\projects\SquareGame\Task2\SquareGame.Web\obj\Debug\net8.0\scopedcss\bundle\SquareGameWeb.styles.css
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\appsettings.Development.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\appsettings.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.exe
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.deps.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.runtimeconfig.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.AssemblyReference.cache
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfoInputs.cache
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfo.cs
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.CoreCompileInputs.cache
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.SquareGameWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.build.SquareGameWeb.props
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SquareGameWeb.props
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SquareGameWeb.props
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.pack.json
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\scopedcss\bundle\SquareGameWeb.styles.css
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGa.290847A5.Up2Date
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\refint\SquareGameWeb.dll
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.genruntimeconfig.cache
+D:\projects\SquareGame\SquareGame Api\SquareGame.Web\obj\Debug\net8.0\ref\SquareGameWeb.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\appsettings.Development.json
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\appsettings.json
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.exe
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.deps.json
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.runtimeconfig.json
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\Microsoft.AspNetCore.OpenApi.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\projects\SquareGame\Api\SquareGame.Web\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.AssemblyReference.cache
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfoInputs.cache
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.AssemblyInfo.cs
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.csproj.CoreCompileInputs.cache
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cs
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.MvcApplicationPartsAssemblyInfo.cache
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.SquareGameWeb.Microsoft.AspNetCore.StaticWebAssets.props
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.build.SquareGameWeb.props
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SquareGameWeb.props
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SquareGameWeb.props
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\staticwebassets.pack.json
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\scopedcss\bundle\SquareGameWeb.styles.css
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGa.290847A5.Up2Date
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.dll
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\refint\SquareGameWeb.dll
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.pdb
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\SquareGameWeb.genruntimeconfig.cache
+D:\projects\SquareGame\Api\SquareGame.Web\obj\Debug\net8.0\ref\SquareGameWeb.dll
